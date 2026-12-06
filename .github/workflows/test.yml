@@ -90,6 +90,9 @@ jobs:
 
           for path in \
             Changes \
+            LICENSE \
+            SECURITY.md \
+            CONTRIBUTING.md \
             Makefile.PL \
             README.md \
             WebSocket.xs \
